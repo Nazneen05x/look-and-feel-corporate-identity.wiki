@@ -3,7 +3,7 @@
 
 ## Analyseren 🔎
 
-**Het doel van deze sprint:** is de huisstijl van de opdrachtgever implementeren op de website (platform, user story) waar aan je werkt.
+**Het doel van deze sprint:** is de huisstijl van de opdrachtgever implementeren op de website (platform, user story) waaraan je werkt.
 
 **Deze sprint bestaat uit één leertaak en drie Deeltaken:**
 
@@ -26,6 +26,9 @@ In deze sprint ben ik opnieuw begonnen, met mijn website (component) voor de opd
 ### Breakdown schets ✏️
 
 Voor deze sprint heb ik geen schetsen (ontwerp) gemaakt, maar ik heb alleen geprobeerd om een breakdown schets te maken voor de navigatie (menu).
+
+![image](https://user-images.githubusercontent.com/112861261/208636788-04e2a979-ef49-4f22-8b3a-ca1bc17aefc2.png)
+
 
 ## Integreren ✒️ - Testen 🧪
 
