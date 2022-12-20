@@ -21,6 +21,12 @@ In deze sprint ben ik opnieuw begonnen, met mijn website (component) voor de opd
  2. > Als ouder wil ik in een dagboek aantekeningen kunnen maken zodat ik niet vergeet wat er is gebeurd.
  3. > Als ouder wil ik een checklist kunnen afvinken zodat ik weet welke supplementen ik al heb gegeven en welke ik nog moet doen.
 
+## Ontwerpen 🖌️
+
+### Breakdown schets ✏️
+
+Voor deze sprint heb ik geen schetsen (ontwerp) gemaakt, maar ik heb alleen geprobeerd om een breakdown schets te maken voor de navigatie (menu).
+
 ## Integreren ✒️ - Testen 🧪
 
 ### Integreren:
