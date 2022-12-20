@@ -31,7 +31,7 @@ Voor deze sprint heb ik geen schetsen (ontwerp) gemaakt, maar ik heb alleen gepr
 
 ## Bouwen 🛠️
 
-Ik heb niet veel gecodeerd deze sprint voor de leertaak, omdat ik was te veel bezig met de deeltaken. Maar ik heb toch wat kunnen maken, ik heb een menu (navigatie) en een afvinklijst gemaakt.
+Ik heb niet veel gecodeerd deze sprint voor de leertaak, omdat ik was te veel bezig met de deeltaken. Maar ik heb toch wat kunnen maken, ik heb een menu (navigatie) en een afvinklijst gemaakt.Ik heb de afvinklijst gemaakt met behulp van een youtube video 
 
 > Ik heb de navigatie (menu) van de living style guide geïmplementeerd in het platform (website) van de opdrachtgever. Ik heb de kleuren en de patroon van de opdrachtgever geïmplementeerd in het platform (website).
 
