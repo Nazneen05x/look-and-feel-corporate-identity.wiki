@@ -29,6 +29,19 @@ Voor deze sprint heb ik geen schetsen (ontwerp) gemaakt, maar ik heb alleen gepr
 
 ![image](https://user-images.githubusercontent.com/112861261/208636788-04e2a979-ef49-4f22-8b3a-ca1bc17aefc2.png)
 
+## Bouwen 🛠️
+
+Ik heb niet veel gecodeerd deze sprint voor de leertaak, omdat ik was te veel bezig met de deeltaken. Maar ik heb toch wat kunnen maken, ik heb een menu (navigatie) en een afvinklijst gemaakt.
+
+> Ik heb de navigatie (menu) van de living style guide geïmplementeerd in het platform (website) van de opdrachtgever.
+
+* > Bekijk hier de code van de navigatie (menu) **HTML:** https://github.com/Nazneen05x/look-and-feel-corporate-identity/blob/main/index.html#L14-L25
+
+* > Bekijk hier de code van de navigatie (menu) **CSS:** https://github.com/Nazneen05x/look-and-feel-corporate-identity/blob/main/index.css#L15-L65
+
+* > Bekijk hier de code van de afvinklijst **HTML:** https://github.com/Nazneen05x/look-and-feel-corporate-identity/blob/main/index.html#L27-L53
+
+* > Bekijk hier de code van de afvinklijst **CSS:**  https://github.com/Nazneen05x/look-and-feel-corporate-identity/blob/main/index.css#L67-L161
 
 ## Integreren ✒️ - Testen 🧪
 
