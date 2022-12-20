@@ -20,3 +20,16 @@ In deze sprint ben ik opnieuw begonnen, met mijn website (component) voor de opd
  1. > Als ouder wil ik in een agenda overzicht krijgen, zodat ik weet op welke dag ik een supplement voor een allergie moet geven.
  2. > Als ouder wil ik in een dagboek aantekeningen kunnen maken zodat ik niet vergeet wat er is gebeurd.
  3. > Als ouder wil ik een checklist kunnen afvinken zodat ik weet welke supplementen ik al heb gegeven en welke ik nog moet doen.
+
+## Integreren ✒️ - Testen 🧪
+
+### Integreren:
+Zoals altijd fork ik eerst de leertaak en daarna via GitHub-desktop de code klonen naar mijn laptop.
+
+![image](https://user-images.githubusercontent.com/112861261/208633476-4c336b5a-928f-4e66-8279-dfc6630812d2.png)
+
+### Testen:
+
+Ik heb de live server gebruikt om te Controleren of alles goed gaat. Is een standaard extensie die ik gebruikt, om te kijken of alles goed werkt wat ik codeer in mijn editor. Ik gebruik Google Chrome om het online (internet) te bekijken.
+
+![image](https://user-images.githubusercontent.com/112861261/208634195-0390c655-7e24-4f76-8090-c2e6daf44cd1.png)
